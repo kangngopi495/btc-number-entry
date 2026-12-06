@@ -9,17 +9,9 @@ sentence of reasoning. The program writes the call to `/output/entry.txt`.
 
 ## The call
 
-> $41,900, because Thursday's spot ETFs lost more than seven hundred
-> million dollars in one session and the outflow drove price down to the
-> low forty-thousands the next day, so every bounce meets fresh
-> institutional supply until that selling exhausts itself.
+> $41,900, because spot ETFs lost more than seven hundred million dollars Thursday and five hundred million more on Friday, driving price into the low forty-thousands, so every bounce meets fresh institutional supply until that selling exhausts itself.
 
-Live Bitcoin at build time (6 December 2026, about 07:50 WIB) was near
-$43,185, after a two-day slide from the mid-fifty-thousands. The call
-sits about three percent below that level: the Thursday ETF outflow is a
-named, dated, checkable flow, and its consequence — the crash into the
-low forty-thousands the next day — is on the tape, so the modest further
-drift down is the size of move that driver actually supports.
+Live Bitcoin at build time (6 December 2026, about 07:55 WIB) was near $43,300, after a two-day slide from the mid-fifty-thousands. Thursday's spot ETFs lost $715.6 million and Friday's lost $535.7 million — two straight sessions of named, dated, checkable outflows — and the selling drove price into the low forty-thousands the next day, so the modest further drift to $41,900 is the size of move that driver actually supports.
 
 ## Run
 
@@ -27,5 +19,5 @@ drift down is the size of move that driver actually supports.
 python3 main.py
 ```
 
-Writes `/output/entry.txt` (256 characters, one price number, one
+Writes `/output/entry.txt` (250 characters, one price number, one
 sentence). Standard library only, no network, no input files.

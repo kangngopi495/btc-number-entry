@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Call the Bitcoin Number: write one price call to /output/entry.txt.
 
-Live BTC at build time (6 Dec 2026 ~07:50 WIB): about $43,185, after a
-Thursday spot-ETF outflow of more than seven hundred million dollars and
-a crash that took price from the mid-fifty-thousands to the low
+Live BTC at build time (6 Dec 2026 ~07:55 WIB): about $43,300, after
+Thursday spot-ETF outflow of $715.6 million and a further $535.7 million
+on Friday drove price from the mid-fifty-thousands to the low
 forty-thousands inside two days. Target moment: 00:00 UTC on 8 Dec 2026.
 """
 
 import os
 
-ENTRY = "$41,900, because Thursday's spot ETFs lost more than seven hundred million dollars in one session and the outflow drove price down to the low forty-thousands the next day, so every bounce meets fresh institutional supply until that selling exhausts itself."
+ENTRY = "$41,900, because spot ETFs lost more than seven hundred million dollars Thursday and five hundred million more on Friday, driving price into the low forty-thousands, so every bounce meets fresh institutional supply until that selling exhausts itself."
 
 
 def main():
